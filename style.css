@@ -392,7 +392,7 @@ backdrop-filter: blur(8px);
         to bottom,
         rgba(0,0,0,0.8) 9%,
         rgba(0,0,0,0.4) 30%
-    ),url("../../images/About_Us_2.png"); 
+    ),url("images/About_Us_2.png"); 
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -839,7 +839,7 @@ backdrop-filter: blur(8px);
     background:linear-gradient(
         to bottom,
         rgba(0,0,0,0.2) 10%
-    ),url("../../images/Services3Copy.png"); 
+    ),url("images/Services3Copy.png"); 
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -855,7 +855,7 @@ backdrop-filter: blur(8px);
         to bottom,
         rgba(0,0,0,0.8) 9%,
         rgba(0,0,0,0.4) 30%
-    ),url("../../images/TheGoodShip.png"); 
+    ),url("images/TheGoodShip.png"); 
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
